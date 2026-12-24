@@ -1,0 +1,11 @@
+{
+  "id": "design",
+  "name": "System Design",
+  "port": 3102,
+  "fields": {
+    "system": "System to design",
+    "scope": "User journey and constraints",
+    "setup": "Local tools and stack",
+    "demo": "Demo and acceptance checks"
+  }
+}

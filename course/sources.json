@@ -1,0 +1,54 @@
+{
+  "slo": {
+    "label": "Google SRE service objectives",
+    "url": "https://sre.google/sre-book/service-level-objectives/"
+  },
+  "idem": {
+    "label": "Stripe idempotent requests",
+    "url": "https://docs.stripe.com/api/idempotent_requests"
+  },
+  "sql": {
+    "label": "PostgreSQL isolation",
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html"
+  },
+  "constraints": {
+    "label": "PostgreSQL constraints",
+    "url": "https://www.postgresql.org/docs/current/ddl-constraints.html"
+  },
+  "cache": {
+    "label": "Redis cache-aside",
+    "url": "https://redis.io/docs/latest/develop/use-cases/cache-aside/"
+  },
+  "outbox": {
+    "label": "AWS transactional outbox",
+    "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html"
+  },
+  "retry": {
+    "label": "AWS retry guidance",
+    "url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/"
+  },
+  "c4": {
+    "label": "C4 architecture diagrams",
+    "url": "https://c4model.com/"
+  },
+  "webhooks": {
+    "label": "Stripe webhook delivery",
+    "url": "https://docs.stripe.com/webhooks"
+  },
+  "chainlink": {
+    "label": "Chainlink technical interviews",
+    "url": "https://chainlinklabs.com/interviewing/technical"
+  },
+  "coin": {
+    "label": "Coinbase engineering interviews",
+    "url": "https://www.coinbase.com/blog/interviewing-engineers-in-the-ai-era-lessons-from-a-year-of-rebuilding"
+  },
+  "arta": {
+    "label": "Arta platform engineering role",
+    "url": "https://jobs.ashbyhq.com/artafinance/6575896b-cc08-4626-924b-95eabaee5138/"
+  },
+  "privy": {
+    "label": "Stripe and Privy engineering role",
+    "url": "https://stripe.com/careers/listing/software-engineer-privy/7235875"
+  }
+}

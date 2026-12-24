@@ -1,0 +1,4 @@
+interface:
+  display_name: "System Design project coach"
+  short_description: "Choose a system and verify the HLD and LLD"
+  default_prompt: "Use $project-coach to check prerequisites and ask me about my project choices when ready."
